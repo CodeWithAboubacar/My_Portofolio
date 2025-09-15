@@ -163,26 +163,26 @@ section {
     height: 80vh;
 }
 
-.section_pic-container{
+.section__pic-container{
     display: flex;
     height: 400px;
     width: 400px;
     margin: auto 0;
 }
 
-.section_text{
+.section__text{
     align-self: center;
     text-align: center;
 }
 
-.section_text p{
-    font-weight: 600;
+.section__text p{
+    font-weight: 800;
 }
 
-.section_text_p1{
+.section__text__p1{
     text-align: center;
 }
-.section_text_p2{
+.section__text__p2{
     font-size: 1.75rem;
     margin-bottom: 1rem;
 }
@@ -192,7 +192,7 @@ section {
     text-align: center;
 }
 
-#social-container{
+#socials-container{
     display: flex;
     justify-content: center;
     margin-top: 1rem;
@@ -298,7 +298,7 @@ section {
     height:80%;
 }
 
-.section_pic-container{
+.section__pic-container{
     height: 400px;
     width: 400px;
     margin: auto 0;
